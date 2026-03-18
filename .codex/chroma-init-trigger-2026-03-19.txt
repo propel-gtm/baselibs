@@ -1,1 +1,1 @@
-No-op trigger to initialize the Chroma collection for baselibs evaluation.
+Trigger file for Chroma collection initialization.
